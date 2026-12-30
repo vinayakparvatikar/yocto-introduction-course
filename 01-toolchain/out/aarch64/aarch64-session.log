@@ -1,0 +1,27 @@
+Script started on 2026-12-30 11:19:44-05:00 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="97" LINES="19"]
+?2004h0;vinayak@raspberry: ~/project/01-toolchainvinayak@raspberry:~/project/01-toolchain $ 2P2Pechoe"=== Hardware Model ===" && cat /proc/device-tree/model && echo "" && \
+echo "=== Kernel & Arch ===" && uname -a && \
+echo "=== OS Release ===" && cat /etc/os-release | grep -E "PRETTY_NAME|NAME|VERSION=" && \
+0;vinayak@raspberry:=~/project/01-toolchainvinayak@raspberry:~/project/01-toolchain $ echo "=== Hardware Model ===" && cat /proc/device-tree/model && echo "" && \
+echo "=== Kernel & Arch ===" && uname -a && \
+echo "=== OS Release ===" && cat /etc/os-release | grep -E "PRETTY_NAME|NAME|VERSION=" && \
+echo "=== Hostname ===" && hostname
+===0Hardware Model ===
+Raspberry Pi 4 Model B Rev 1.2
+=== Kernel & Arch ===
+Linux raspberry 6.18.65+rpt-rpi-v8 #1 SMP PREEMPT Debian 1:6.18.65-1+rpt1 (2026-11-27) aarch64 GNU/Linux
+=== OS Release ===
+PRETTY_NAME="Debian GNU/Linux 13 (trixie)"
+NAME="Debian GNU/Linux"
+VERSION="13 (trixie)"
+VERSION_CODENAME=trixie
+=== Hostname ===
+raspberry
+?2004h0;vinayak@raspberry: ~/project/01-toolchainvinayak@raspberry:~/project/01-toolchain $ ls
+hellol libmessage.so  raspberry-session.log
+?2004h0;vinayak@raspberry: ~/project/01-toolchainvinayak@raspberry:~/project/01-toolchain $ ./hello
+Hellolfrom a shared library!
+?2004h0;vinayak@raspberry: ~/project/01-toolchainvinayak@raspberry:~/project/01-toolchain $ exit
+exit4l
+
+Script done on 2026-12-30 11:20:57-05:00 [COMMAND_EXIT_CODE="0"]
